@@ -1,0 +1,1 @@
+Model artifacts are saved here after running `python scripts/train.py`.
